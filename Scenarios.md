@@ -4,10 +4,10 @@
  - Can share items.
 
 
-# The user is log in
+### The user is log in
  - Have ability to upload new items, save items, request items, access profile page, report an item, share items.
  - Can log out using menu button.
 
 
-# No internet conection
+### No internet connection
  -  Error message appear.
