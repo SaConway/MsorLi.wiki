@@ -9,5 +9,12 @@
  - Can log out using menu button.
 
 
-### No internet connection
- -  Error message appear.
+### No internet / server connection
+ - Error message appear.
+ - Can't access any data from the app.
+
+
+### Interruptions while uploading new item or request
+ - Save last data in the system, that next time the data will appear.
+
+
