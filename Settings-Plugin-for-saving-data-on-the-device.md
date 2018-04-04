@@ -1,0 +1,1 @@
+[https://jamesmontemagno.github.io/SettingsPlugin/](https://jamesmontemagno.github.io/SettingsPlugin/)
